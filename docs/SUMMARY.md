@@ -1,3 +1,4 @@
 # Rust Low Level
 
-El índice se completa a través del plan operativo del curso.
+- [Representación y bits](01-representacion-y-bits.md)
+- [Layout y caché](02-layout-y-cache.md)
