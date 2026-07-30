@@ -26,7 +26,7 @@ fronteras `unsafe`; FFI y assembly; cierre editorial.
 5. **Interoperabilidad:** ABI, FFI y assembly como lectura e inspección;
    cualquier llamada externa real queda fuera de alcance sin autorización. [x]
 6. **Cierre:** capítulos, ejercicios, soluciones, referencias y auditoría
-   editorial en `draft`.
+   editorial en `draft`. [x]
 
 Cada fase tiene tres entregas trazables: especificación, modelo seguro probado
 y capítulo. Las fases de punteros/FFI pueden cerrar con una demostración
@@ -43,7 +43,8 @@ El curso queda completo en `draft` cuando cada unidad tenga contrato, modelo,
 capítulo, Mermaid, ejemplos, ejercicios, soluciones y límites; todos los
 issues quedan cerrados por PRs trazables y el Project no tenga pendientes.
 
-## Siguiente bloque recomendado
+## Estado posterior al plan
 
-Cierre: consolidar glosario, referencias, checklist editorial y auditoría de
-trazabilidad. El estado editorial se conserva en `draft`.
+La implementación está completa como borrador técnico. El siguiente paso es
+revisión humana editorial y técnica; no marcar como `reviewed` ni `published`
+sin la decisión correspondiente.
