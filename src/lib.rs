@@ -4,3 +4,4 @@
 //! documentan antes de que una autorización explícita permita implementarlas.
 
 pub mod bits;
+pub mod layout;
