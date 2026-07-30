@@ -18,9 +18,9 @@ fronteras `unsafe`; FFI y assembly; cierre editorial.
 
 ## Fases
 
-1. **Fundación:** contrato del curso, glosario y crate sin dependencias.
-2. **Representación:** enteros, endianness, máscaras y operaciones de bits.
-3. **Memoria:** layout, tamaño, alignment, padding y caché como modelo.
+1. **Fundación:** contrato del curso, glosario y crate sin dependencias. [x]
+2. **Representación:** enteros, endianness, máscaras y operaciones de bits. [x]
+3. **Memoria:** layout, tamaño, alignment, padding y caché como modelo. [x]
 4. **Punteros y seguridad:** referencias, ownership en la frontera y análisis
    conceptual de `unsafe`; no se usa `unsafe` sin autorización específica.
 5. **Interoperabilidad:** ABI, FFI y assembly como lectura e inspección;
@@ -45,5 +45,5 @@ issues quedan cerrados por PRs trazables y el Project no tenga pendientes.
 
 ## Siguiente bloque recomendado
 
-Fundación: crear el crate, glosario y contrato de representación; no requiere
-`unsafe`, nightly ni dependencias externas.
+Punteros y seguridad: especificar el concepto y sus fronteras antes de crear
+un modelo seguro. No requiere `unsafe`, nightly ni dependencias externas.
