@@ -22,7 +22,7 @@ fronteras `unsafe`; FFI y assembly; cierre editorial.
 2. **Representación:** enteros, endianness, máscaras y operaciones de bits. [x]
 3. **Memoria:** layout, tamaño, alignment, padding y caché como modelo. [x]
 4. **Punteros y seguridad:** referencias, ownership en la frontera y análisis
-   conceptual de `unsafe`; no se usa `unsafe` sin autorización específica.
+   conceptual de `unsafe`; no se usa `unsafe` sin autorización específica. [x]
 5. **Interoperabilidad:** ABI, FFI y assembly como lectura e inspección;
    cualquier llamada externa real queda fuera de alcance sin autorización.
 6. **Cierre:** capítulos, ejercicios, soluciones, referencias y auditoría
@@ -45,5 +45,5 @@ issues quedan cerrados por PRs trazables y el Project no tenga pendientes.
 
 ## Siguiente bloque recomendado
 
-Punteros y seguridad: especificar el concepto y sus fronteras antes de crear
-un modelo seguro. No requiere `unsafe`, nightly ni dependencias externas.
+FFI y assembly: especificar ABI, límites de interoperabilidad e inspección
+antes de crear el modelo seguro. No requiere `unsafe`, nightly ni dependencias.
