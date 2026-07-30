@@ -24,7 +24,7 @@ fronteras `unsafe`; FFI y assembly; cierre editorial.
 4. **Punteros y seguridad:** referencias, ownership en la frontera y análisis
    conceptual de `unsafe`; no se usa `unsafe` sin autorización específica. [x]
 5. **Interoperabilidad:** ABI, FFI y assembly como lectura e inspección;
-   cualquier llamada externa real queda fuera de alcance sin autorización.
+   cualquier llamada externa real queda fuera de alcance sin autorización. [x]
 6. **Cierre:** capítulos, ejercicios, soluciones, referencias y auditoría
    editorial en `draft`.
 
@@ -45,5 +45,5 @@ issues quedan cerrados por PRs trazables y el Project no tenga pendientes.
 
 ## Siguiente bloque recomendado
 
-FFI y assembly: especificar ABI, límites de interoperabilidad e inspección
-antes de crear el modelo seguro. No requiere `unsafe`, nightly ni dependencias.
+Cierre: consolidar glosario, referencias, checklist editorial y auditoría de
+trazabilidad. El estado editorial se conserva en `draft`.
