@@ -2,3 +2,5 @@
 //!
 //! El crate no usa `unsafe`: las fronteras que lo requieren se estudian y
 //! documentan antes de que una autorización explícita permita implementarlas.
+
+pub mod bits;
