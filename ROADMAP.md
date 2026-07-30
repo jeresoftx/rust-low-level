@@ -5,4 +5,5 @@ controladas de `unsafe`, FFI y lectura de assembly. El estado editorial siempre
 es `draft` hasta revisión humana.
 
 El [GitHub Project #22](https://github.com/users/jeresoftx/projects/22) contiene
-milestones e issues de la ruta crítica. El primer bloque es `#1 → #2 → #3 → #4`.
+milestones e issues de la ruta crítica. Las seis fases están implementadas y el
+contenido permanece en `draft` hasta revisión humana.
