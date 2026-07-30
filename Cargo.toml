@@ -1,0 +1,10 @@
+[package]
+name = "rust-low-level"
+version = "0.1.0"
+edition = "2021"
+description = "Modelos educativos de programación de bajo nivel en Rust."
+license = "MIT"
+
+[lib]
+name = "rust_low_level"
+path = "src/lib.rs"
