@@ -2,6 +2,8 @@
 
 **Estado:** draft
 
+**Representación operativa:** [GitHub Project #22](https://github.com/users/jeresoftx/projects/22).
+
 ## Objetivo
 
 Entregar un curso y crate educativo para comprender representación de datos,
